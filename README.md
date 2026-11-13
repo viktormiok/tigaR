@@ -21,7 +21,7 @@
 
 ## Overview
 
-The R-package __`tigaR`__ performs temporal integrative differential expression analysis of omics data, sequencing count RNA-seq and continuous microarray data.
+The R package __`tigaR`__ performs temporal integrative differential expression analysis of omics data, sequencing count RNA-seq and continuous microarray data.
 
 A generalized linear mixed model with low‑rank thin‑plate splines is used to characterize temporal variation in gene expression. Model parameters are estimated through an empirical Bayes approach that leverages the integrated nested Laplace approximation for computational efficiency. In an iterative procedure, posterior distributions of both hyperparameters and model parameters are updated. The empirical Bayes framework induces shrinkage on multiple dispersion‑related parameters, yielding more stable parameter estimates, improved control of false positives, and enhanced reproducibility. Furthermore, to obtain more robust estimates of DNA copy number effects, the model incorporates multivariate parameters defined over triplets of features, thereby imposing a spatial prior on the copy‑number component.
 
@@ -31,12 +31,12 @@ With the proposed R package __`tigaR`__ for analysis of time-course multilevel m
  - Identification of temporal differential gene expression, where the method yields improvements in sensitivity, specificity, and reproducibility compared to existing methods.
  Using the same spline to model up‑ and down‑regulated genes can help identify consistent patterns across cell lines, whereas allowing different splines provides greater flexibility to capture temporal variation over time.
  - Identify temporal differential expression induced by DNA copy number abnormalities and/or miRNA expression levels.
- - Identify miRNA targets for the mRNA gene expression in a time-course fashion.
+ - Identify miRNA targets for mRNA gene expression in a time-course fashion.
  
 <img src="https://user-images.githubusercontent.com/22052679/148564343-38e60761-cb5e-4e1d-966a-77e541a7d1e1.png" align="top" height="540" width="600">
 
 
-**Note:** If you can choose to use Windows or Unix/Linux, opt for the latter. __`tigaR`__ runs more efficiently under Unix/Linux than Windows. NOTE:  When running __`tigaR`__ you may see *** WARNINGS ***  from [__`INLA`__](https://www.r-inla.org/) (e.g., on eigenvalues, or convergence, or even something like 18500 Aborted...). They can currently not be suppressed, because C code produces them. Please ignore them. 
+**Note:** If you can choose to use Windows or Unix/Linux, opt for the latter. __`tigaR`__ runs more efficiently under Unix/Linux than Windows. NOTE:  When running __`tigaR`__, you may see *** WARNINGS ***  from [__`INLA`__](https://www.r-inla.org/) (e.g., on eigenvalues, or convergence, or even something like 18500 Aborted...). They cannot currently be suppressed, because C code produces them. Please ignore them. 
 
 ## Installation
 
