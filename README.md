@@ -58,11 +58,11 @@ utils::vignette("tigaR")
 
 If installing __`tigaR`__ natively is challenging due to your system configuration, you can instead run it using a Docker container.
 
-**Note:** Docker Machine has Memory and CPU limits on Mac OS X. To control it, please check instructions either for [CLI](https://stackoverflow.com/questions/32834082/how-to-increase-docker-machine-memory-mac/32834453#32834453) or for [Docker Desktop](https://docs.docker.com/docker-for-mac/#advanced).
+**Note:** Docker Machine has Memory and CPU limits on Mac OS X. To control them, please check instructions either for [CLI](https://stackoverflow.com/questions/32834082/how-to-increase-docker-machine-memory-mac/32834453#32834453) or for [Docker Desktop](https://docs.docker.com/docker-for-mac/#advanced).
 
-For building a Docker image from the Dockerfile, download the [Dockerfile](https://github.com/viktormiok/tigaR/blob/main/Dockerf) (available in this repo) and run the following command to create it:
+To build a Docker image from the Dockerfile, download the [Dockerfile](https://github.com/viktormiok/tigaR/blob/main/Dockerf) (available in this repo) and run the following command to create it:
 ```
-docker build -t tigaR.
+docker build -t tigaR
 ```
 This will create a __`tigaR`__ Docker image on your system (Please be patient, as the build may take approximately 30–50 minutes to complete).
 You can then run it using the following command:
